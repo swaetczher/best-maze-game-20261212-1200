@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LENTERA LABIRIN — lantern maze: 5 seeded levels, filling minimap, keys, compass, wisp</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #05070F;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #game {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    background: #070B1A;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="LENTERA LABIRIN: game labirin lentera, 5 level, peta terisi saat jalan, gerbang emas KELUAR"></canvas>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
